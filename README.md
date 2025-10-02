@@ -1,5 +1,5 @@
 Exercício 1.                                    nome = input("Digite seu nome: ")
-print(f"Olá, {nome}!")                                                                 Exercício 2.                                   numero = int(input("Digite um número inteiro: "))
+print(f"Olá, {nome}!")                                                                                                                  Exercício 2.                                   numero = int(input("Digite um número inteiro: "))
 print("Você digitou:", numero).                                                         Exercício 3.                                   n1 = int(input("Digite o primeiro número: "))
 n2 = int(input("Digite o segundo número: "))
 print("A soma é:", n1 + n2).                                                           Exercício 4.                                   idade = int(input("Digite sua idade: "))
